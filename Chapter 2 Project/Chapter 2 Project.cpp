@@ -4,12 +4,15 @@ using namespace std;
 
 int main()
 {
-    float customers = 16500;
-    float energyCustomers = 0.15;
-    float citrusCustomers = 0.58;
+    int customers = 16500;
+    const double energy = 0.15;
+    const double citrus = 0.58;
 
-    cout << "Out of 16500 customers around " << customers * energyCustomers << " buy one or more energy drinks per week\n";
-    cout << "of them, around " << customers * energyCustomers * citrusCustomers << " prefer citrus-flavored energy drinks";
+    int energyCustomers = customers * energy;
+    int citrusCustomers = energyCustomers * citrus;
+
+    cout << "Out of 16500 customers around " << energyCustomers << " buy one or more energy drinks per week\n";
+    cout << "of them, around " <<  citrusCustomers << " prefer citrus-flavored energy drinks";
 
     return 0;
 }
